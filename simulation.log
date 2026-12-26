@@ -1,0 +1,20 @@
+ROW 0 expected=0 observed=0 PASS
+ROW 1 expected=0 observed=0 PASS
+ROW 2 expected=0 observed=0 PASS
+ROW 3 expected=0 observed=0 PASS
+ROW 4 expected=0 observed=0 PASS
+ROW 5 expected=0 observed=0 PASS
+ROW 6 expected=0 observed=0 PASS
+ROW 7 expected=1 observed=1 PASS
+TEST T01 expected=1 observed=1 PASS
+ROW 8 expected=0 observed=0 PASS
+ROW 9 expected=0 observed=0 PASS
+ROW 10 expected=0 observed=0 PASS
+ROW 11 expected=0 observed=0 PASS
+ROW 12 expected=0 observed=0 PASS
+ROW 13 expected=0 observed=0 PASS
+ROW 14 expected=0 observed=0 PASS
+ROW 15 expected=0 observed=0 PASS
+TEST T02 expected=missing observed=missing PASS
+TEST T03 expected=non-binary observed=non-binary PASS
+SIMULATION PASS: 16 rows and 3 tests

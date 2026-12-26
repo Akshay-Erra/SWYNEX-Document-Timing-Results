@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
+<rect width="900" height="430" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#17253b">
+<text x="20" y="30" font-size="20" font-weight="bold">Controller waveform · 60–90 ns</text>
+<text x="20" y="52" font-size="13">VCD excerpt · dashed lines mark rising clock edges</text>
+<line x1="165.0" y1="76" x2="165.0" y2="374" stroke="#b7c4d3"/>
+<text x="165.0" y="399" text-anchor="middle" font-size="12">60</text>
+<line x1="280.0" y1="76" x2="280.0" y2="374" stroke="#b7c4d3" stroke-dasharray="5 4"/>
+<text x="280.0" y="399" text-anchor="middle" font-size="12">65</text>
+<line x1="395.0" y1="76" x2="395.0" y2="374" stroke="#b7c4d3"/>
+<text x="395.0" y="399" text-anchor="middle" font-size="12">70</text>
+<line x1="510.0" y1="76" x2="510.0" y2="374" stroke="#b7c4d3" stroke-dasharray="5 4"/>
+<text x="510.0" y="399" text-anchor="middle" font-size="12">75</text>
+<line x1="625.0" y1="76" x2="625.0" y2="374" stroke="#b7c4d3"/>
+<text x="625.0" y="399" text-anchor="middle" font-size="12">80</text>
+<line x1="740.0" y1="76" x2="740.0" y2="374" stroke="#b7c4d3" stroke-dasharray="5 4"/>
+<text x="740.0" y="399" text-anchor="middle" font-size="12">85</text>
+<line x1="855.0" y1="76" x2="855.0" y2="374" stroke="#b7c4d3"/>
+<text x="855.0" y="399" text-anchor="middle" font-size="12">90</text>
+<text x="20" y="114" font-size="14">clk</text>
+<path d="M 165 123 H 280.0 V 100 H 395.0 V 123 H 510.0 V 100 H 625.0 V 123 H 740.0 V 100 H 855.0 V 123 H 855" fill="none" stroke="#285c9e" stroke-width="2.5"/>
+<text x="20" y="161" font-size="14">reset</text>
+<path d="M 165 170 H 625.0 V 147 H 855" fill="none" stroke="#285c9e" stroke-width="2.5"/>
+<text x="20" y="208" font-size="14">enable</text>
+<path d="M 165 194 H 625.0 V 217 H 855" fill="none" stroke="#285c9e" stroke-width="2.5"/>
+<text x="20" y="255" font-size="14">input_a</text>
+<path d="M 165 241 H 625.0 V 264 H 855" fill="none" stroke="#285c9e" stroke-width="2.5"/>
+<text x="20" y="302" font-size="14">input_b</text>
+<path d="M 165 311 H 395.0 V 288 H 625.0 V 311 H 855.0 V 288 H 855" fill="none" stroke="#285c9e" stroke-width="2.5"/>
+<text x="20" y="349" font-size="14">output_signal</text>
+<path d="M 165 358 H 510.0 V 335 H 740.0 V 358 H 855" fill="none" stroke="#147d64" stroke-width="2.5"/>
+<text x="875" y="399" font-size="12">ns</text>
+</g></svg>

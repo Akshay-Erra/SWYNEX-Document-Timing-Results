@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (HDL, source T08)",1,1,PASS,simulation.log
+T02,Missing input (synthetic testbench check),missing,missing,PASS,simulation.log
+T03,Constraint violation (synthetic testbench check),non-binary,non-binary,PASS,simulation.log
